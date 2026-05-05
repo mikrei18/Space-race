@@ -1,10 +1,12 @@
-[gd_scene load_steps=4 format=3 uid="uid://cfu32h4cilwii"]
+[gd_scene load_steps=5 format=3 uid="uid://cfu32h4cilwii"]
 
+[ext_resource type="Script" uid="uid://cq65qipd5xxut" path="res://Scenes/Track/Track.gd" id="1_0do6f"]
 [ext_resource type="Texture2D" uid="uid://bv4p2obeldpqh" path="res://Assets/Images/GrassBg.png" id="1_okhpi"]
 [ext_resource type="Texture2D" uid="uid://y8hkki1xfqn6" path="res://Assets/Images/Monza.png" id="3_0do6f"]
 [ext_resource type="PackedScene" uid="uid://bm5a6xemrji80" path="res://Scenes/Track/car/Car.tscn" id="3_0ld5s"]
 
 [node name="Track" type="Node"]
+script = ExtResource("1_0do6f")
 
 [node name="Backround" type="Sprite2D" parent="."]
 position = Vector2(583, 358)
