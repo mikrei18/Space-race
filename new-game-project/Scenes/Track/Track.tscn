@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://cfu32h4cilwii"]
+
+[ext_resource type="Texture2D" uid="uid://bv4p2obeldpqh" path="res://Assets/Images/GrassBg.png" id="1_okhpi"]
+[ext_resource type="Texture2D" uid="uid://y8hkki1xfqn6" path="res://Assets/Images/Monza.png" id="3_0do6f"]
+[ext_resource type="PackedScene" uid="uid://bm5a6xemrji80" path="res://Scenes/Track/car/Car.tscn" id="3_0ld5s"]
+
+[node name="Track" type="Node"]
+
+[node name="Backround" type="Sprite2D" parent="."]
+position = Vector2(583, 358)
+scale = Vector2(0.816992, 0.780762)
+texture = ExtResource("1_okhpi")
+
+[node name="track" type="Sprite2D" parent="."]
+position = Vector2(595, 330)
+scale = Vector2(0.625, 0.587824)
+texture = ExtResource("3_0do6f")
+
+[node name="car" parent="." instance=ExtResource("3_0ld5s")]
+position = Vector2(519, 327)
+scale = Vector2(1.1, 1.1)
+
+[node name="track collison" type="Area2D" parent="."]
+position = Vector2(21, 26)
+scale = Vector2(0.816992, 0.780762)
+collision_layer = 0
+collision_mask = 0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="track collison"]
+position = Vector2(0.715993, 1.79802)
+scale = Vector2(0.928401, 0.820198)
+polygon = PackedVector2Array(480.444, 371.024, 531.862, 274.206, 599.1, 158.65, 361.788, 155.527, 328.828, 313.246, 307.734, 478.773, 328.828, 723.94, 513.404, 773.91, 588.553, 692.708, 641.289, 661.477, 687.433, 673.969, 716.438, 708.324, 770.492, 789.526, 1172.6, 761.417, 1147.55, 669.285, 1130.41, 606.822, 1113.28, 550.605, 1088.23, 463.157, 920.789, 519.374, 786.313, 559.974, 688.751, 586.521, 636.015, 599.014, 587.235, 558.413, 579.324, 520.935, 591.19, 469.403, 513.404, 450.664, 485.718, 419.433)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="track collison"]
+polygon = PackedVector2Array(413.713, 11.5272, 269.28, 15.3696, 235.008, 40.9856, 188.496, 226.702, 176.256, 288.18, 168.912, 357.343, 166.464, 439.314, 190.944, 641.681, 197.064, 676.262, 217.872, 696.755, 304.777, 721.09, 457.777, 756.953, 507.961, 767.199, 534.889, 756.953, 598.537, 695.474, 647.497, 744.145, 669.529, 760.795, 694.009, 765.918, 932.69, 754.391, 1067.33, 746.706, 1166.47, 740.302, 1201.97, 736.46, 1227.67, 718.529, 1237.47, 692.913, 1237.47, 669.858, 1135.87, 368.87, 1105.27, 280.495, 1084.47, 262.564, 1058.76, 253.598, 1011.03, 261.283, 674.425, 345.816, 659.737, 306.111, 625.465, 289.461, 605.881, 283.057, 731.953, 85.8136, 717.265, 35.8624, 680.545, 8.96564, 422.281, 10.2464, 419.833, -87.0944, 913.498, -84.2372, 1204.42, -90.9368, 1526.33, -80.6904, 1499.61, 477.893, 1474.92, 993.901, 658.084, 935.318, -7.34401, 887.594, 88.1282, -106.306, 410.041, -85.8136)
